@@ -1,2 +1,15 @@
-node_modules
-uploads
+node_modules/
+uploads/
+.env
+.env.*
+!.env.example
+backup-*/
+*.log
+.DS_Store
+*.backup*
+*.bak
+cek-tampilan.html
+*.cookie
+*.pid
+admin-test-result.json
+backup/
