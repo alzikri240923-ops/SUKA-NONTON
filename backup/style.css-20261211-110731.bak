@@ -1,0 +1,1149 @@
+:root{color-scheme:dark;--bg:#090b16;--panel:#121629;--line:#252b45;--text:#f4f5ff;--muted:#9299b6;--purple:#8b5cf6;--blue:#4f8cff;--pink:#d36bff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1d1740 0,transparent 38%),var(--bg);color:var(--text);font:15px Inter,system-ui,sans-serif;min-height:100vh}header{height:68px;padding:0 max(18px,calc((100% - 1100px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#090b16d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(18px)}.brand{display:flex;gap:11px;align-items:center;color:white;text-decoration:none;font-weight:800;letter-spacing:.5px}.brand-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--purple),var(--blue));box-shadow:0 6px 24px #8055f455}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;margin-top:2px}.status,.muted{color:var(--muted);font-size:12px}.screen{display:none;max-width:1100px;margin:auto;padding:34px 20px 70px}.screen.active{display:block}.hero{padding:30px 0 20px}.eyebrow{font-size:10px;letter-spacing:2px;color:#b69aff;font-weight:800}.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.03;margin:12px 0}.hero h1 span{background:linear-gradient(90deg,#b28bff,#65a9ff);background-clip:text;color:transparent}.sub{color:var(--muted);max-width:430px}.panel,.watch-card{background:linear-gradient(145deg,#151a30,#101426);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 18px 55px #0003}.panel{max-width:520px}.panel label{display:block;color:#c2c7dc;font-size:12px;margin:12px 0 6px}.panel label small{color:var(--muted)}input{min-width:0;width:100%;padding:13px 14px;border:1px solid #303753;border-radius:11px;background:#0b1020;color:white;font:inherit;outline:none}input:focus{border-color:#9571ff;box-shadow:0 0 0 3px #8b5cf622}button{border:0;border-radius:11px;padding:12px 16px;font:700 13px system-ui,sans-serif;cursor:pointer;color:white}.primary{background:linear-gradient(100deg,#8654ed,#477fe9);box-shadow:0 8px 24px #7450e633}.primary span{float:right}.secondary{background:#222943;border:1px solid #343c5d}.panel button{width:100%;margin-top:12px}.or{text-align:center;color:#69718e;font-size:10px;letter-spacing:1.6px;margin:20px 0 10px}.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.join-grid input:first-child{text-transform:uppercase;letter-spacing:2px}.error{color:#ff8caa;font-size:12px;min-height:16px}.rooms{max-width:520px;margin-top:28px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}.section-head h2,.section-head h3{font-size:14px;margin:0}.section-head>span{font-size:10px;color:#7be0ba;letter-spacing:1px}.room-card,.person{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;margin-top:8px;background:#11162a}.room-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.room-head h2{margin:4px 0}.tiny{padding:8px 11px;font-size:11px}.watch-card{padding:14px}.watch-card #playerWrap{position:relative;aspect-ratio:16/9;background:#050711;border-radius:13px;overflow:hidden;display:grid;place-items:center}.watch-card video,.watch-card iframe{width:100%;height:100%;border:0;object-fit:contain}.watch-card video{display:none}#ytPlayer{position:absolute;inset:0;width:100%;height:100%}#ytPlayer iframe{width:100%;height:100%}#playerPlaceholder{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:12px}#playerPlaceholder span{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#8654ed;color:white;font-size:20px}#playerPlaceholder b{color:white}.host-media{display:none;grid-template-columns:1fr auto;gap:8px;margin-top:12px}.host-media button{white-space:nowrap}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{position:relative;min-height:120px;background:#171d33;border:1px solid var(--line);border-radius:13px;overflow:hidden;display:grid;place-items:center}.tile video{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.tile .tile-name{position:absolute;bottom:7px;left:8px;font-size:11px;background:#080b16c9;padding:5px 8px;border-radius:7px}.tile .avatar{font-size:28px;color:#a995ff}.controls{display:flex;gap:9px;margin:14px 0}.control{background:#202743;border:1px solid #343c5d;min-width:88px}.control.active{background:#4b347f;border-color:#a17aff}.grid-bottom{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin-top:18px}.compact{max-width:none;padding:15px}.compact h3{font-size:13px;margin:0 0 12px}.compact #msgs{height:150px;overflow:auto;font-size:12px}.msg{margin:8px 0;overflow-wrap:anywhere}.msg b{color:#b69aff}.send-row{display:flex;gap:7px}.send-row input{padding:10px}.send-row button{background:#6848bd}.person{font-size:12px;margin-top:6px;padding:9px}.person button{padding:6px 8px;background:#442c51;font-size:10px}.live-dot{color:#7be0ba;font-size:10px}.room-head .muted b{letter-spacing:2px;color:white}.host-media input{min-width:0}@media(min-width:800px){#home.active{display:grid;grid-template-columns:1fr 520px;column-gap:55px;align-items:center;padding-top:60px}#home .hero{grid-column:1;grid-row:1}#home>.panel{grid-column:2;grid-row:1 / span 2}#home .rooms{grid-column:1;grid-row:2;margin-top:0}}@media(max-width:600px){.screen{padding:22px 14px 50px}.hero{padding-top:20px}.panel{padding:16px}.grid-bottom{grid-template-columns:1fr}.room-head{align-items:flex-start}.host-media{grid-template-columns:1fr}.controls{display:grid;grid-template-columns:repeat(3,1fr)}.control{min-width:0;padding:12px 5px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+#ytPlayer:empty{pointer-events:none}
+
+/* Pemutar video responsif portrait dan landscape */
+.watch-card #playerWrap{
+  width:100%;
+  aspect-ratio:16/9;
+  height:auto;
+  min-height:0;
+}
+
+.watch-card #filePlayer{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:#000;
+  pointer-events:auto;
+}
+
+#playerWrap:has(#filePlayer[style*="display: block"]){
+  aspect-ratio:16/9;
+}
+
+.watch-card #playerWrap{
+  max-height:75vh;
+}
+
+
+/* SPLIT SCREEN */
+#splitStage{display:contents}
+.camera-panel{display:contents}
+.split-toggle{align-self:flex-end;margin:0 0 8px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;background:#24213d;color:#fff}
+.split-chat-dock{display:none}
+#chatOverlay{position:absolute;left:0;right:0;bottom:12%;z-index:8;overflow:hidden;pointer-events:none}
+.chat-fly{width:max-content;max-width:none;white-space:nowrap;color:#fff;font-size:clamp(14px,2vw,22px);font-weight:700;text-shadow:0 2px 5px #000,0 0 8px #000;animation:chatFly 9s linear forwards}
+@keyframes chatFly{from{transform:translateX(-110%)}to{transform:translateX(110vw)}}
+#room.split-mode #splitStage{display:grid;grid-template-columns:minmax(125px,34%) minmax(0,1fr);gap:10px;height:calc(100dvh - 150px);min-height:260px;max-height:850px}
+#room.split-mode .camera-panel{display:flex;flex-direction:column;min-width:0;min-height:0;overflow-y:auto;position:relative;background:#0d1121;border:1px solid var(--line);border-radius:12px;padding:7px}
+#room.split-mode .camera-panel .section-head{margin:3px 0 8px}
+#room.split-mode #tiles{display:grid;grid-template-columns:1fr;gap:8px;align-content:start}
+#room.split-mode .tile{min-height:100px;height:clamp(90px,17vh,160px)}
+#room.split-mode .tile.camera-focused{position:absolute;inset:0;z-index:12;width:100%;height:100%;min-height:100%;background:#050711}
+#room.split-mode .controls{flex-wrap:wrap;gap:5px;margin:8px 0}
+#room.split-mode .controls button{font-size:11px;padding:7px}
+#room.split-mode .watch-card{display:flex;flex-direction:column;min-width:0;min-height:0;height:100%;overflow:hidden;margin:0}
+#room.split-mode #playerWrap{flex:1;min-height:140px;height:auto;max-height:none;aspect-ratio:auto}
+#room.split-mode #hostMedia{flex-shrink:0}
+#room.split-mode .split-chat-dock{display:block;flex-shrink:0;padding-top:7px}
+#room.split-mode .split-chat-dock .send-row{display:flex;gap:6px}
+#room.split-mode .split-chat-dock input{min-width:0;flex:1}
+#room.split-mode .grid-bottom{display:none}
+#room.split-mode .watch-card #watchMsg{display:none}
+@media(max-width:600px) and (orientation:landscape){
+ #room.split-mode #splitStage{grid-template-columns:minmax(105px,32%) minmax(0,1fr);height:calc(100dvh - 105px);min-height:220px}
+ #room.split-mode .tile{min-height:80px;height:19vh}
+}
+@media(orientation:portrait){
+ #room.split-mode #splitStage{height:70dvh;min-height:300px}
+}
+
+/* Penyesuaian ukuran kamera dan layar film */
+#room.split-mode #splitStage{
+  grid-template-columns:minmax(85px,22%) minmax(0,1fr);
+  gap:7px;
+}
+
+#room.split-mode .camera-panel{
+  padding:5px;
+}
+
+#room.split-mode #tiles{
+  gap:6px;
+}
+
+#room.split-mode .tile{
+  min-height:65px;
+  height:clamp(60px,12vh,105px);
+}
+
+#room.split-mode .tile .tile-name{
+  font-size:11px;
+}
+
+#room.split-mode #playerWrap{
+  min-width:0;
+  width:100%;
+}
+
+@media(max-width:600px){
+  #room.split-mode #splitStage{
+    grid-template-columns:minmax(85px,22%) minmax(0,1fr);
+  }
+}
+
+/* Mode fullscreen seperti pemutar video */
+#room.split-mode #splitStage{
+  grid-template-columns:minmax(80px,20%) minmax(0,1fr);
+  gap:8px;
+}
+
+#room.split-mode .camera-panel{
+  padding:5px;
+  overflow-y:auto;
+}
+
+#room.split-mode .tile{
+  height:clamp(58px,11vh,100px);
+  min-height:58px;
+}
+
+#splitStage:fullscreen{
+  position:fixed!important;
+  inset:0!important;
+  z-index:99999!important;
+  display:grid!important;
+  grid-template-columns:minmax(85px,20vw) minmax(0,1fr)!important;
+  width:100vw!important;
+  height:100vh!important;
+  height:100dvh!important;
+  max-height:none!important;
+  min-height:0!important;
+  padding:8px!important;
+  gap:8px!important;
+  margin:0!important;
+  background:#090b16!important;
+  box-sizing:border-box!important;
+}
+
+#splitStage:fullscreen .camera-panel{
+  min-height:0;
+  overflow-y:auto;
+}
+
+#splitStage:fullscreen .watch-card{
+  min-width:0;
+  min-height:0;
+  height:100%;
+}
+
+#splitStage:fullscreen #playerWrap{
+  flex:1;
+  min-height:0;
+  max-height:none;
+  height:auto;
+}
+
+#splitStage:fullscreen #filePlayer,
+#splitStage:fullscreen #ytPlayer{
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+}
+
+#splitStage:fullscreen .tile{
+  height:clamp(55px,11vh,100px);
+  min-height:55px;
+}
+
+/* Layout nonton bersama */
+#room.split-mode #splitStage{
+  display:grid;
+  grid-template-columns:minmax(85px,20%) minmax(0,1fr);
+  gap:8px;
+  width:100%;
+  height:calc(100dvh - 145px);
+  min-height:250px;
+  max-height:none;
+}
+
+#room.split-mode .camera-panel{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  min-height:0;
+  overflow:hidden;
+  padding:5px;
+  background:#0d1121;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+
+#room.split-mode .camera-panel .section-head{
+  flex-shrink:0;
+  margin:4px 0 8px;
+}
+
+#room.split-mode #tiles{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-auto-rows:105px;
+  align-content:start;
+  gap:7px;
+  flex:1;
+  min-height:0;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  padding-right:3px;
+}
+
+#room.split-mode #tiles .tile{
+  width:100%;
+  height:105px;
+  min-height:105px;
+}
+
+#room.split-mode #tiles .tile.camera-focused{
+  position:relative;
+  inset:auto;
+  width:100%;
+  height:105px;
+  min-height:105px;
+}
+
+#room.split-mode .controls{
+  display:flex;
+  flex-shrink:0;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:7px 0 2px;
+}
+
+#room.split-mode .controls button{
+  min-width:0;
+  flex:1;
+  padding:7px 3px;
+  font-size:10px;
+}
+
+#room.split-mode .watch-card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  min-height:0;
+  height:100%;
+  padding:8px;
+  margin:0;
+  overflow:hidden;
+}
+
+#room.split-mode .split-toggle{
+  flex-shrink:0;
+  align-self:flex-end;
+  margin:0 0 6px;
+}
+
+#room.split-mode #playerWrap{
+  flex:1;
+  width:100%;
+  min-width:0;
+  min-height:0;
+  height:auto;
+  max-height:none;
+  aspect-ratio:auto;
+}
+
+#room.split-mode .split-chat-dock{
+  display:block;
+  flex-shrink:0;
+  min-width:0;
+  padding-top:7px;
+}
+
+#room.split-mode .split-chat-dock .panel.compact{
+  max-width:none;
+  padding:5px 0 0;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+}
+
+#room.split-mode .split-chat-dock .panel.compact h3{
+  display:none;
+}
+
+#room.split-mode .split-chat-dock #msgs{
+  height:55px;
+  overflow-y:auto;
+  padding:4px 7px;
+  font-size:11px;
+  scrollbar-width:thin;
+}
+
+#room.split-mode .split-chat-dock .send-row{
+  display:flex;
+  gap:6px;
+}
+
+#room.split-mode .split-chat-dock .send-row input{
+  flex:1;
+  min-width:0;
+  padding:9px;
+}
+
+#room.split-mode .split-chat-dock .send-row button{
+  width:auto;
+  margin:0;
+}
+
+#room.split-mode .grid-bottom{
+  display:none;
+}
+
+#room.split-mode #watchMsg{
+  display:none;
+}
+
+/* Fullscreen landscape */
+#splitStage:fullscreen{
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  display:grid;
+  grid-template-columns:minmax(85px,20vw) minmax(0,1fr);
+  width:100vw;
+  height:100vh;
+  height:100dvh;
+  max-height:none;
+  min-height:0;
+  padding:8px;
+  gap:8px;
+  margin:0;
+  background:#090b16;
+  box-sizing:border-box;
+}
+
+#splitStage:fullscreen .camera-panel{
+  min-height:0;
+}
+
+#splitStage:fullscreen .watch-card{
+  height:100%;
+  min-height:0;
+}
+
+#splitStage:fullscreen #playerWrap{
+  flex:1;
+  min-height:0;
+  max-height:none;
+}
+
+/* Chat berjalan dari kanan ke kiri */
+#chatOverlay{
+  overflow:hidden;
+}
+
+.chat-fly{
+  animation:chatFlyRightToLeft 9s linear forwards;
+}
+
+@keyframes chatFlyRightToLeft{
+  from{transform:translateX(110%)}
+  to{transform:translateX(-110%)}
+}
+
+@media(max-width:600px){
+  #room.split-mode #splitStage{
+    grid-template-columns:minmax(85px,20%) minmax(0,1fr);
+    height:calc(100dvh - 110px);
+  }
+
+  #room.split-mode #tiles{
+    grid-auto-rows:90px;
+  }
+
+  #room.split-mode #tiles .tile{
+    height:90px;
+    min-height:90px;
+  }
+}
+
+/* ===== NOBAR CINEMA: NORMAL VIEW ===== */
+#splitStage{display:contents}
+#cameraPanel{display:contents}
+.watch-card{position:relative}
+.split-toggle{
+  display:block;
+  margin:0 0 9px auto;
+  padding:8px 13px;
+  background:#292345;
+  border:1px solid #514276;
+  font-size:12px;
+}
+#room:not(.split-mode) .watch-card{margin-bottom:18px}
+#room:not(.split-mode) #playerWrap{width:100%}
+#room:not(.split-mode) .section-head{margin-top:18px}
+#room:not(.split-mode) #tiles{margin-bottom:12px}
+#room:not(.split-mode) .camera-panel{display:contents}
+
+/* ===== NOBAR CINEMA: LANDSCAPE / FULLSCREEN ===== */
+#room.split-mode #splitStage,
+#splitStage:fullscreen{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  width:100vw;
+  height:100dvh;
+  max-width:none;
+  min-height:0;
+  max-height:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  overflow:hidden;
+  background:#03040a;
+}
+#room.split-mode .camera-panel{display:none!important}
+#room.split-mode .watch-card,
+#splitStage:fullscreen .watch-card{
+  position:relative;
+  display:flex;
+  flex:1;
+  flex-direction:column;
+  width:100%;
+  height:100%;
+  min-width:0;
+  min-height:0;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  border:0;
+  border-radius:0;
+  background:#03040a;
+  box-shadow:none;
+}
+#room.split-mode .split-toggle{
+  position:absolute;
+  z-index:30;
+  top:10px;
+  right:10px;
+  width:38px;
+  height:38px;
+  margin:0;
+  padding:0;
+  border:1px solid #ffffff55;
+  border-radius:50%;
+  background:#111827aa;
+  color:white;
+  font-size:22px;
+  line-height:1;
+  backdrop-filter:blur(10px);
+}
+#room.split-mode #playerWrap,
+#splitStage:fullscreen #playerWrap{
+  position:relative;
+  display:block;
+  flex:1;
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  aspect-ratio:auto;
+  overflow:hidden;
+  border-radius:0;
+  background:#000;
+}
+#room.split-mode #playerWrap video,
+#room.split-mode #playerWrap iframe,
+#splitStage:fullscreen #playerWrap video,
+#splitStage:fullscreen #playerWrap iframe{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+#room.split-mode #hostMedia,
+#room.split-mode #watchMsg,
+#splitStage:fullscreen #hostMedia,
+#splitStage:fullscreen #watchMsg{
+  display:none!important;
+}
+#room.split-mode #splitChatDock{
+  display:flex!important;
+  flex:0 0 auto;
+  align-items:center;
+  gap:7px;
+  width:100%;
+  min-height:62px;
+  padding:6px 8px;
+  padding-bottom:max(6px,env(safe-area-inset-bottom));
+  background:#0c1020;
+  border-top:1px solid #ffffff18;
+}
+#room.split-mode .split-chat-dock .panel.compact{
+  display:flex;
+  flex:1;
+  align-items:center;
+  gap:8px;
+  width:auto;
+  min-width:0;
+  max-width:none;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+#room.split-mode .split-chat-dock .panel.compact h3{display:none}
+#room.split-mode .split-chat-dock #msgs{
+  flex:1;
+  min-width:0;
+  height:42px;
+  overflow:auto;
+  font-size:11px;
+}
+#room.split-mode .split-chat-dock .msg{margin:3px 0}
+#room.split-mode .split-chat-dock .send-row{
+  flex:1;
+  min-width:0;
+  max-width:48%;
+  gap:5px;
+}
+#room.split-mode .split-chat-dock .send-row input{
+  min-width:0;
+  padding:9px;
+  font-size:12px;
+}
+#room.split-mode .split-chat-dock .send-row button{
+  flex:0 0 auto;
+  margin:0;
+  padding:9px 11px;
+  font-size:11px;
+}
+#room.split-mode .controls{
+  display:flex!important;
+  flex:0 0 auto;
+  gap:5px;
+  margin:0;
+  padding:0;
+}
+#room.split-mode .controls .control{
+  display:grid;
+  place-items:center;
+  width:38px;
+  min-width:38px;
+  height:38px;
+  margin:0;
+  padding:0;
+  border-radius:11px;
+  font-size:17px;
+}
+#room.split-mode .controls .control span{display:none}
+#room.split-mode #chatOverlay{
+  position:absolute;
+  inset:0;
+  z-index:10;
+  overflow:hidden;
+  pointer-events:none;
+}
+#room.split-mode .chat-fly{
+  position:absolute;
+  left:100%;
+  white-space:nowrap;
+  color:white;
+  font-size:clamp(13px,2vw,20px);
+  font-weight:700;
+  text-shadow:0 1px 5px #000,0 1px 12px #000;
+  animation:cinemaChatFly 10s linear forwards;
+}
+@keyframes cinemaChatFly{
+  from{transform:translateX(0)}
+  to{transform:translateX(-150vw)}
+}
+@media(max-width:700px){
+  #room:not(.split-mode) .tiles{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  #room:not(.split-mode) .tile{min-height:105px}
+}
+@media(max-height:420px){
+  #room.split-mode #splitChatDock{
+    min-height:54px;
+    padding:4px 6px;
+  }
+  #room.split-mode .split-chat-dock #msgs{height:34px}
+  #room.split-mode .controls .control{
+    width:34px;
+    min-width:34px;
+    height:34px;
+  }
+}
+
+/* ===== FIX FINAL: KAMERA KIRI, VIDEO KANAN ===== */
+#room.split-mode #splitStage,
+#splitStage:fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 99999 !important;
+  display: grid !important;
+  grid-template-columns: minmax(125px, 23%) minmax(0, 77%) !important;
+  grid-template-rows: minmax(0, 1fr) !important;
+  gap: 0 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #05060b !important;
+}
+
+/* KAMERA SELALU DI KIRI */
+#room.split-mode #cameraPanel,
+#splitStage:fullscreen #cameraPanel {
+  display: flex !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  padding: 7px !important;
+  background: #101426 !important;
+  border: 0 !important;
+  border-right: 1px solid #30334a !important;
+  border-radius: 0 !important;
+}
+
+#room.split-mode #cameraPanel .section-head,
+#splitStage:fullscreen #cameraPanel .section-head {
+  flex: 0 0 auto !important;
+  margin: 5px 0 9px !important;
+}
+
+#room.split-mode #tiles,
+#splitStage:fullscreen #tiles {
+  display: flex !important;
+  flex: 1 !important;
+  flex-direction: column !important;
+  align-content: flex-start !important;
+  gap: 8px !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+}
+
+#room.split-mode #tiles .tile,
+#splitStage:fullscreen #tiles .tile {
+  flex: 0 0 105px !important;
+  width: 100% !important;
+  height: 105px !important;
+  min-height: 105px !important;
+  position: relative !important;
+}
+
+/* VIDEO SELALU DI KANAN */
+#room.split-mode .watch-card,
+#splitStage:fullscreen .watch-card {
+  display: flex !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #000 !important;
+}
+
+#room.split-mode #playerWrap,
+#splitStage:fullscreen #playerWrap {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  border-radius: 0 !important;
+  background: #000 !important;
+}
+
+#room.split-mode #playerWrap video,
+#room.split-mode #playerWrap iframe,
+#splitStage:fullscreen #playerWrap video,
+#splitStage:fullscreen #playerWrap iframe {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+#room.split-mode #hostMedia,
+#room.split-mode #watchMsg,
+#splitStage:fullscreen #hostMedia,
+#splitStage:fullscreen #watchMsg {
+  display: none !important;
+}
+
+/* CHAT DAN KONTROL DI BAWAH VIDEO */
+#room.split-mode #splitChatDock,
+#splitStage:fullscreen #splitChatDock {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  gap: 7px !important;
+  width: 100% !important;
+  min-height: 60px !important;
+  padding: 5px !important;
+  background: #101426 !important;
+}
+
+#room.split-mode .split-chat-dock .panel.compact,
+#splitStage:fullscreen .split-chat-dock .panel.compact {
+  display: flex !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+  align-items: center !important;
+  gap: 7px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+#room.split-mode .split-chat-dock h3 {
+  display: none !important;
+}
+
+#room.split-mode .split-chat-dock #msgs {
+  flex: 1 !important;
+  height: 40px !important;
+  min-width: 0 !important;
+  overflow-y: auto !important;
+}
+
+#room.split-mode .split-chat-dock .send-row {
+  flex: 1 !important;
+  min-width: 0 !important;
+  max-width: 48% !important;
+}
+
+#room.split-mode .split-chat-dock .send-row input {
+  min-width: 0 !important;
+  padding: 8px !important;
+}
+
+#room.split-mode .controls {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  gap: 4px !important;
+  margin: 0 !important;
+}
+
+#room.split-mode .controls .control {
+  display: grid !important;
+  place-items: center !important;
+  width: 35px !important;
+  min-width: 35px !important;
+  height: 35px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+#room.split-mode .controls .control span {
+  display: none !important;
+}
+
+#room.split-mode #splitToggle {
+  position: absolute !important;
+  z-index: 100 !important;
+  top: 8px !important;
+  right: 8px !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: #171b2dcc !important;
+}
+
+#room.split-mode #chatOverlay {
+  position: absolute !important;
+  inset: 0 !important;
+  pointer-events: none !important;
+  overflow: hidden !important;
+}
+
+@media (max-height: 420px) {
+  #room.split-mode #tiles .tile {
+    flex-basis: 85px !important;
+    height: 85px !important;
+    min-height: 85px !important;
+  }
+  #room.split-mode #splitChatDock {
+    min-height: 49px !important;
+  }
+}
+
+/* Garis hitam tipis pembatas atas video saat fullscreen */
+#room.split-mode .watch-card::before {
+  content: "";
+  display: block;
+  flex: 0 0 5px;
+  width: 100%;
+  background: #000;
+  border-bottom: 1px solid #252525;
+  z-index: 20;
+}
+
+
+/* Kamera peserta portrait 3:4 saat layar diperbesar */
+#room.split-mode #tiles .tile,
+#splitStage:fullscreen #tiles .tile {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 3 / 4 !important;
+  overflow: hidden !important;
+}
+
+
+/* ===== MODERN BRIGHT THEME: NORMAL + PEMBESAR ===== */
+
+/* Tema dasar */
+body {
+  background: #f1f5fb !important;
+  color: #202b3c !important;
+}
+
+#room {
+  color: #202b3c !important;
+}
+
+.watch-card,
+.panel,
+#cameraPanel {
+  background: #ffffff !important;
+  color: #202b3c !important;
+  border: 1px solid #dce5f0 !important;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 16px rgba(40, 65, 100, .07) !important;
+}
+
+.section-head,
+h2, h3, h4 {
+  color: #26364b !important;
+}
+
+input, textarea, select {
+  background: #f8faff !important;
+  color: #26364b !important;
+  border: 1px solid #d5dfec !important;
+  border-radius: 10px !important;
+}
+
+button {
+  background: #2878e5 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 2px 7px rgba(40, 120, 229, .16) !important;
+}
+
+.tile {
+  background: #e8eef7 !important;
+  border: 1px solid #d4dfed !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+}
+
+.muted {
+  color: #718198 !important;
+}
+
+/* ===== PEMBESAR: VIDEO KIRI, KAMERA KANAN ===== */
+#room.split-mode #splitStage,
+#splitStage:fullscreen {
+  grid-template-columns: minmax(0, 77%) minmax(125px, 23%) !important;
+  background: #edf3fa !important;
+}
+
+#room.split-mode .watch-card,
+#splitStage:fullscreen .watch-card {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  background: #ffffff !important;
+}
+
+#room.split-mode #cameraPanel,
+#splitStage:fullscreen #cameraPanel {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  background: #f5f8fd !important;
+  border-left: 1px solid #dce5f0 !important;
+  border-right: 0 !important;
+  color: #26364b !important;
+}
+
+#room.split-mode #tiles .tile,
+#splitStage:fullscreen #tiles .tile {
+  aspect-ratio: 3 / 4 !important;
+  border: 1px solid #d5dfec !important;
+  border-radius: 11px !important;
+  background: #e8eef7 !important;
+}
+
+#room.split-mode #splitChatDock,
+#splitStage:fullscreen #splitChatDock {
+  background: #f5f8fd !important;
+  border-top: 1px solid #dce5f0 !important;
+  color: #26364b !important;
+}
+
+#room.split-mode .split-chat-dock .panel.compact,
+#splitStage:fullscreen .split-chat-dock .panel.compact {
+  background: transparent !important;
+  color: #26364b !important;
+}
+
+#room.split-mode #splitToggle {
+  background: #2878e5 !important;
+  color: #ffffff !important;
+}
+
+#room.split-mode #playerWrap,
+#splitStage:fullscreen #playerWrap {
+  background: #000000 !important;
+}
+
+
+/* ===== SUKA NONTON: MODERN WARM MINIMAL ===== */
+:root {
+  --bg: #f2f4f1;
+  --panel: #ffffff;
+  --line: #e1e6e1;
+  --text: #202923;
+  --muted: #758078;
+  --purple: #287568;
+  --blue: #4b8c80;
+  --pink: #d1845d;
+}
+
+body {
+  background: #f2f4f1 !important;
+  color: #202923 !important;
+}
+
+.panel, .watch-card {
+  background: #ffffff !important;
+  color: #202923 !important;
+  border: 1px solid #e1e6e1 !important;
+  box-shadow: 0 5px 20px rgba(35, 55, 43, .055) !important;
+}
+
+h1, h2, h3, h4, label {
+  color: #26332c !important;
+}
+
+p, small, .muted {
+  color: #758078 !important;
+}
+
+button, .button {
+  background: #287568 !important;
+  color: #ffffff !important;
+  border: 1px solid #287568 !important;
+  box-shadow: none !important;
+}
+
+button:hover, .button:hover {
+  background: #205e54 !important;
+}
+
+input, textarea, select {
+  background: #f8faf8 !important;
+  color: #202923 !important;
+  border: 1px solid #dce4dd !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #929b94 !important;
+}
+
+.tile {
+  background: #e9efeb !important;
+  border: 1px solid #d9e2dc !important;
+  color: #26332c !important;
+}
+
+.msg {
+  color: #344139 !important;
+}
+
+#room.split-mode #cameraPanel,
+#splitStage:fullscreen #cameraPanel {
+  background: #f5f7f4 !important;
+  border-right: 1px solid #dce4dd !important;
+}
+
+#room.split-mode #splitChatDock,
+#splitStage:fullscreen #splitChatDock {
+  background: #f5f7f4 !important;
+  border-top: 1px solid #dce4dd !important;
+}
+
+#room.split-mode .split-chat-dock .panel.compact,
+#splitStage:fullscreen .split-chat-dock .panel.compact {
+  background: transparent !important;
+  color: #26332c !important;
+}
+
+#room.split-mode #splitToggle {
+  background: #ffffffdd !important;
+  color: #26332c !important;
+  border: 1px solid #dce4dd !important;
+}
+
+#playerWrap {
+  background: #080a09 !important;
+}
+
+
+/* ===== PERJELAS NAMA PESERTA DAN KODE RUANGAN ===== */
+
+/* Nama peserta dan daftar anggota */
+#people,
+#people *,
+#tiles .tile,
+#tiles .tile *,
+.participant-name,
+.member-name {
+  color: #202923 !important;
+  text-shadow: none !important;
+}
+
+/* Judul dan kode room */
+#roomCode,
+#roomCode *,
+#roomId,
+#roomId *,
+.room-code,
+.room-id,
+.room-info,
+.room-info *,
+#room h1,
+#room h2,
+#room h3 {
+  color: #202923 !important;
+  text-shadow: none !important;
+}
+
+/* Input kode ruangan dan nama */
+#code,
+#roomCodeInput,
+#name {
+  color: #202923 !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd7ce !important;
+  font-weight: 600 !important;
+}
+
+/* Label dan teks kecil */
+#room label,
+#room .muted,
+#room .section-head {
+  color: #46554b !important;
+}
+
+
+/* Nama peserta: kontras tinggi dan mudah dibaca */
+#tiles .tile,
+#tiles .tile *,
+#people,
+#people * {
+  color: #17251d !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  font-weight: 700 !important;
+}
+
+
+/* Label nama yang menempel pada video kamera peserta */
+#tiles .tile [class*="name"],
+#tiles .tile [class*="label"],
+#tiles .tile [class*="caption"] {
+  color: #17251d !important;
+  background: #ffffff !important;
+  opacity: 1 !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  text-shadow: none !important;
+  padding: 5px 9px !important;
+  border-radius: 7px !important;
+  border: 1px solid #dce4dd !important;
+  z-index: 20 !important;
+}
+
+
+/* ===== DAFTAR ANGGOTA: JELAS DAN MUDAH DIBACA ===== */
+#people {
+  color: #17251d !important;
+  background: #ffffff !important;
+}
+
+#people * {
+  color: #17251d !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  font-weight: 600 !important;
+}
+
+#people > *,
+#people .person,
+#people .member,
+#people .participant {
+  background: #f5f8f5 !important;
+  border: 1px solid #e0e7e1 !important;
+  border-radius: 9px !important;
+  padding: 8px 10px !important;
+  margin-bottom: 6px !important;
+}
+
+
+
+/* Status koneksi WebRTC pada tile peserta */
+#tiles .tile .peer-status{
+ position:absolute!important;
+ top:8px!important;
+ right:8px!important;
+ z-index:30!important;
+ display:inline-flex!important;
+ align-items:center!important;
+ padding:5px 8px!important;
+ border-radius:20px!important;
+ color:#ffffff!important;
+ background:#64748b!important;
+ font-size:10px!important;
+ line-height:1.2!important;
+ font-weight:700!important;
+ border:1px solid #ffffff55!important;
+ box-shadow:0 2px 8px #0002!important;
+ pointer-events:none!important;
+}
+#tiles .tile .peer-status[data-state="connected"]{background:#16834a!important;color:#fff!important}
+#tiles .tile .peer-status[data-state="failed"]{background:#b42318!important;color:#fff!important}
+#tiles .tile .peer-status[data-state="disconnected"]{background:#b7791f!important;color:#fff!important}
+#tiles .tile .peer-status[data-state="local"]{background:#2563eb!important;color:#fff!important}

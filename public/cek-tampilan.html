@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cek Layout</title>
+<style>
+body{background:#101426;color:white;font:14px monospace;padding:12px}
+iframe{width:100%;height:700px;background:white;border:1px solid white}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<h3>Diagnostik Layout SUKA NONTON</h3>
+<pre id="hasil">Memuat aplikasi...</pre>
+<iframe id="app" src="/"></iframe>
+<script>
+const frame=document.querySelector('#app');
+frame.onload=()=>{
+ const d=frame.contentDocument;
+ const selectors=['body','header','main','#home','.hero','.hero h1','.panel','#room'];
+ const hasil=selectors.map(s=>{
+  const e=d.querySelector(s);
+  if(!e)return s+': TIDAK DITEMUKAN';
+  const r=e.getBoundingClientRect(),c=getComputedStyle(e);
+  return `${s}: lebar=${Math.round(r.width)} tinggi=${Math.round(r.height)} font=${c.fontSize} display=${c.display}`;
+ });
+ document.querySelector('#hasil').textContent=hasil.join('\n');
+};
+</script>
+</body>
+</html>
