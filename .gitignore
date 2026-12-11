@@ -9,3 +9,7 @@ backup-*/
 *.backup*
 *.bak
 cek-tampilan.html
+*.cookie
+*.pid
+admin-test-result.json
+backup/
