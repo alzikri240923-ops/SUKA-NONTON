@@ -1122,3 +1122,28 @@ input::placeholder, textarea::placeholder {
   margin-bottom: 6px !important;
 }
 
+
+
+/* Status koneksi WebRTC pada tile peserta */
+#tiles .tile .peer-status{
+ position:absolute!important;
+ top:8px!important;
+ right:8px!important;
+ z-index:30!important;
+ display:inline-flex!important;
+ align-items:center!important;
+ padding:5px 8px!important;
+ border-radius:20px!important;
+ color:#ffffff!important;
+ background:#64748b!important;
+ font-size:10px!important;
+ line-height:1.2!important;
+ font-weight:700!important;
+ border:1px solid #ffffff55!important;
+ box-shadow:0 2px 8px #0002!important;
+ pointer-events:none!important;
+}
+#tiles .tile .peer-status[data-state="connected"]{background:#16834a!important;color:#fff!important}
+#tiles .tile .peer-status[data-state="failed"]{background:#b42318!important;color:#fff!important}
+#tiles .tile .peer-status[data-state="disconnected"]{background:#b7791f!important;color:#fff!important}
+#tiles .tile .peer-status[data-state="local"]{background:#2563eb!important;color:#fff!important}
